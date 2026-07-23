@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.pytest_cache/
+
+.env
+
+.idea/
+
+*.log
+
+postgres_data/
+
+.DS_Store
